@@ -37,6 +37,8 @@ This project uses the [CIFAR-10 dataset](https://cave.cs.toronto.edu/kriz/cifar.
 
 ## Experimental Results
 
+(https://github.com/RetajAlashqar123/CIFAR-10-Image-Classification/blob/main/Results/model_comparison.png)
+
 | Model | Test Accuracy | Macro F1-score |
 |---|---:|---:|
 | MobileNetV2 | 87.22% | 0.87 |
