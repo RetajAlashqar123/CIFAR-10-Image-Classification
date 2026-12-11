@@ -6,6 +6,12 @@ An academic group project completed as part of the DS3122 Data Modeling course a
 
 The project investigates the performance of classical machine learning, deep learning, and transfer learning approaches in classifying images with high visual variability.
 
+## Project Notebook
+
+The complete implementation, model training, evaluation, and experimental results are available in Google Colab.
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1OlDjTxQtKhQnk1eyy0SJcKqa0ATQC0rA?usp=sharing)
+
 ## Dataset
 
 This project uses the [CIFAR-10 dataset](https://cave.cs.toronto.edu/kriz/cifar.html), a widely used benchmark for image classification and computer vision.
