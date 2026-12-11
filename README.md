@@ -44,7 +44,7 @@ This project uses the [CIFAR-10 dataset](https://cave.cs.toronto.edu/kriz/cifar.
 
 ### Final Model Ranking
 
-![Model Ranking](results/model_ranking.png)
+![Model Ranking](https://github.com/RetajAlashqar123/CIFAR-10-Image-Classification/blob/main/Results/model_ranking.png)
 
 | Model | Test Accuracy | Macro F1-score |
 |---|---:|---:|
